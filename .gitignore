@@ -1,0 +1,25 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+
+# Automatically generated project folders
+data/
+models/
+output/
+
+# Audio & MIDI outputs (in case they are generated outside the output folder)
+*.mid
+*.wav
+*.mp3
+*.sf2
+
+# Environment & IDEs
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

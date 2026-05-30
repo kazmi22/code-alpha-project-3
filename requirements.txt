@@ -1,0 +1,22 @@
+# Core ML & data
+tensorflow>=2.12.0
+numpy>=1.23.0
+
+# Music processing
+music21>=9.1.0
+
+# Utilities
+tqdm>=4.65.0
+matplotlib>=3.7.0
+
+# Audio export (Step 4) — install FluidSynth binary separately:
+#   Linux  : sudo apt install fluidsynth
+#   macOS  : brew install fluid-synth
+#   Windows: https://github.com/FluidSynth/fluidsynth/releases
+midi2audio>=0.1.1
+
+# MIDI playback fallback (Step 4)
+pygame>=2.5.0
+
+# Optional: MP3 export (if ffmpeg is not on PATH)
+# pydub>=0.25.1
